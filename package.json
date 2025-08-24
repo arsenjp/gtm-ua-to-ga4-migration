@@ -1,0 +1,35 @@
+{
+  "name": "gtm-ua-to-ga4-migration",
+  "version": "1.0.0",
+  "description": "A tool to migrate Universal Analytics (UA) tags to Google Analytics 4 (GA4) tags in Google Tag Manager",
+  "main": "src/index.js",
+  "scripts": {
+    "setup": "./setup.sh",
+    "start": "node src/index.js",
+    "dev": "node --inspect src/index.js",
+    "migrate": "node src/index.js",
+    "validate": "node src/validate-inputs.js"
+  },
+  "keywords": [
+    "google-tag-manager",
+    "gtm",
+    "universal-analytics",
+    "ua",
+    "google-analytics-4",
+    "ga4",
+    "migration",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

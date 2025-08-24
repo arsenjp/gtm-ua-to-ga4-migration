@@ -1,0 +1,6 @@
+,tagId,name,firingTriggerId,migrate_to_ga4,event_name
+,1,Button Click Tracking,2,TRUE,button_click
+,3,Form Submit Event,4,TRUE,form_submit
+,5,Video Play Tracking,6,FALSE,video_play
+,7,Scroll Depth Event,8,FALSE,scroll_depth
+,9,Page View Tracking,10,TRUE,page_view

@@ -1,0 +1,256 @@
+{
+  "exportFormatVersion": 2,
+  "containerVersion": {
+    "tag": [
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "tagId": "1",
+        "name": "Button Click Tracking", 
+        "type": "ua",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "trackType",
+            "value": "TRACK_EVENT"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventCategory",
+            "value": "Button"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventAction", 
+            "value": "Click"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventLabel",
+            "value": "{{Click Text}}"
+          }
+        ],
+        "firingTriggerId": ["2"]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "tagId": "3",
+        "name": "Form Submit Event",
+        "type": "ua", 
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "trackType",
+            "value": "TRACK_EVENT"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventCategory",
+            "value": "Form"
+          },
+          {
+            "type": "TEMPLATE", 
+            "key": "eventAction",
+            "value": "Submit"
+          }
+        ],
+        "firingTriggerId": ["4"]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID", 
+        "tagId": "5",
+        "name": "Video Play Tracking",
+        "type": "ua",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "trackType", 
+            "value": "TRACK_EVENT"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventCategory",
+            "value": "Video"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventAction",
+            "value": "Play"
+          }
+        ],
+        "firingTriggerId": ["6"],
+        "paused": true
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "tagId": "7", 
+        "name": "Scroll Depth Event",
+        "type": "ua",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "trackType",
+            "value": "TRACK_EVENT"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventCategory", 
+            "value": "Scroll"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventAction",
+            "value": "Depth"
+          }
+        ],
+        "firingTriggerId": ["8"]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "tagId": "9",
+        "name": "Page View Tracking",
+        "type": "ua",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "trackType",
+            "value": "TRACK_PAGEVIEW"
+          }
+        ],
+        "firingTriggerId": ["10"]
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "triggerId": "2",
+        "name": "Button Click Trigger", 
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Element}}"
+              },
+              {
+                "type": "TEMPLATE", 
+                "key": "arg1",
+                "value": "button"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "triggerId": "4",
+        "name": "Form Submit Trigger",
+        "type": "FORM_SUBMISSION"
+      },
+      {
+        "accountId": "ACCOUNT_ID", 
+        "containerId": "CONTAINER_ID",
+        "triggerId": "6",
+        "name": "Video Play Trigger",
+        "type": "YOUTUBE_VIDEO",
+        "filter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Video Status}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1", 
+                "value": "start"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "triggerId": "8",
+        "name": "Scroll Depth Trigger",
+        "type": "SCROLL_DEPTH"
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "triggerId": "10",
+        "name": "All Pages Trigger",
+        "type": "PAGEVIEW"
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID", 
+        "variableId": "11",
+        "name": "Click Text",
+        "type": "auto_event_var",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "varType",
+            "value": "TEXT"
+          }
+        ]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "variableId": "12", 
+        "name": "Element",
+        "type": "auto_event_var",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "varType",
+            "value": "ELEMENT"
+          }
+        ]
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "variableId": "13",
+        "name": "Video Status",
+        "type": "auto_event_var",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "varType", 
+            "value": "STATUS"
+          }
+        ]
+      }
+    ],
+    "builtInVariable": [
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID",
+        "type": "PAGE_URL"
+      },
+      {
+        "accountId": "ACCOUNT_ID",
+        "containerId": "CONTAINER_ID", 
+        "type": "PAGE_PATH"
+      }
+    ],
+    "folder": []
+  }
+}
